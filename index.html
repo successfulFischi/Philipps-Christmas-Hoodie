@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wo ist mein Pulli? 📦</title>
+    <meta name="description" content="Verfolge deinen Polo Ralph Lauren Hoodie auf seiner Reise durch Deutschland">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main View: Interactive Map -->
+    <div id="mapView" class="view active">
+        <div class="container">
+            <header>
+                <h1>🚚 Paket-Tracking: Dein Hoodie auf Reisen</h1>
+                <p class="subtitle">Verfolge den Polo Ralph Lauren Hoodie auf seiner abenteuerlichen Reise durch Deutschland!</p>
+            </header>
+
+            <div class="map-container">
+                <img src="images/germany-map.svg" alt="Deutschland Karte" class="germany-map">
+
+                <!-- Animated hoodie -->
+                <div id="hoodie" class="hoodie-wrapper">
+                    <img src="images/hoodie.png" alt="Polo Ralph Lauren Hoodie" class="hoodie-img">
+                    <div class="trail"></div>
+                </div>
+
+                <!-- Current location indicator - Hidden as coordinates don't match detailed map -->
+                <!--
+                <div id="locationLabel" class="location-label">
+                    <span id="currentCity">Berlin</span>
+                </div>
+                -->
+            </div>
+
+            <div class="info-box">
+                <p>💡 <strong>Tipp:</strong> Klicke auf den Hoodie, um mehr zu erfahren!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Explanation View: Package Stuck Page -->
+    <div id="explanationView" class="view">
+        <div class="container explanation-container">
+            <div class="explanation-box">
+                <div class="package-icon">📦</div>
+                <h1>Oops! Dein Hoodie steckt fest... 🚧</h1>
+
+                <div class="status-message">
+                    <p class="main-text">
+                        Dein wunderschöner Polo Ralph Lauren Hoodie ist aktuell im berühmten deutschen <strong>Paketstau</strong> gefangen!
+                    </p>
+                    <p class="sub-text">
+                        🚚 Er reist kreuz und quer durch Deutschland auf der Suche nach dem richtigen Weg...
+                    </p>
+                </div>
+
+                <!-- Progress bar -->
+                <div class="progress-container">
+                    <div class="progress-label">
+                        <span>Lieferfortschritt</span>
+                        <span class="progress-percent">73%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <!-- Fun status messages -->
+                <div class="status-updates">
+                    <div class="status-item">
+                        <span class="status-icon">✅</span>
+                        <span>Paket wurde abgeholt</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="status-icon">✅</span>
+                        <span>Hoodie genießt die Reise</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="status-icon">⏳</span>
+                        <span>Steckt irgendwo zwischen München und Hamburg fest...</span>
+                    </div>
+                    <div class="status-item disabled">
+                        <span class="status-icon">⏱️</span>
+                        <span>Zustellung erfolgt bald... hoffentlich!</span>
+                    </div>
+                </div>
+
+                <!-- Call to action -->
+                <div class="cta-section">
+                    <div class="pulse-badge">
+                        <span>🎁 Bald verfügbar!</span>
+                    </div>
+                    <p class="check-back">
+                        Schau regelmäßig vorbei, um zu sehen, wo dein Hoodie gerade herumreist! 🗺️
+                    </p>
+                </div>
+
+                <!-- Future tracking link placeholder -->
+                <!--
+                <div class="tracking-link-section">
+                    <a href="YOUR_TRACKING_URL_HERE" class="btn-tracking" target="_blank">
+                        🔗 Echtes Tracking anzeigen
+                    </a>
+                </div>
+                -->
+
+                <button id="backToMap" class="btn-back">
+                    ← Zurück zur Karte
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Particle effects container -->
+    <div id="particles"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
